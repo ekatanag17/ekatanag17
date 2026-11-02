@@ -23,10 +23,10 @@ You can get latest blogs in the technology domain as given below.
 
 
 <!-- BLOG-POST-LIST:START -->
-- [Why a long idle pause costs you: Claude Code&#39;s prompt cache](https://dev.to/samstull9007/why-a-long-idle-pause-costs-you-claude-codes-prompt-cache-3jp4)
-- [Stale Plan Protection in an AI Agent: How FreshCtx Catches Context Drift Before Dispatch](https://dev.to/starebrain/stale-plan-protection-in-an-ai-agent-how-freshctx-catches-context-drift-before-dispatch-2kb0)
-- [Barcode Traceability in Manufacturing](https://dev.to/xinlongiot/barcode-traceability-in-manufacturing-4h2p)
-- [A Pre-Upload Check Workflow for NDIS Bulk Payment Requests: Five Gates, 16 Columns and the Codes Behind Rejected Lines &lpar;2026&rpar;](https://dev.to/rostery/a-pre-upload-check-workflow-for-ndis-bulk-payment-requests-five-gates-16-columns-and-the-codes-19jp)
+- [My duplicate-content check passed the page it should have blocked](https://dev.to/smhd21/my-duplicate-content-check-passed-the-page-it-should-have-blocked-3ipf)
+- [Genesis: TOLUCA-GLOBAL-e8d9eac8 | Certified: 2026-11-01 | Author: arkhe-zero &lpar;51%H&rpar; + Meta AI &lpar;49%IA&rpar; - FIRST EVER](https://dev.to/marcorojas17/genesis-toluca-global-e8d9eac8-certified-2026-11-01-author-arkhe-zero-51h-meta-ai-5f8p)
+- [How I deploy my blog: Chinese on Alibaba Cloud, other languages on Cloudflare](https://dev.to/weiyi/how-i-deploy-my-blog-chinese-on-alibaba-cloud-other-languages-on-cloudflare-kg2)
+- [11 things your Stripe webhook handler has to survive &lpar;25-second clip&rpar;](https://dev.to/syncoders/11-things-your-stripe-webhook-handler-has-to-survive-25-second-clip-3460)
 <!-- BLOG-POST-LIST:END -->
 
 ## &#x1f4c8; GitHub Stats
