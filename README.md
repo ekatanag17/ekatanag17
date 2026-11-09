@@ -23,10 +23,10 @@ You can get latest blogs in the technology domain as given below.
 
 
 <!-- BLOG-POST-LIST:START -->
-- [My duplicate-content check passed the page it should have blocked](https://dev.to/smhd21/my-duplicate-content-check-passed-the-page-it-should-have-blocked-3ipf)
-- [Genesis: TOLUCA-GLOBAL-e8d9eac8 | Certified: 2026-11-01 | Author: arkhe-zero &lpar;51%H&rpar; + Meta AI &lpar;49%IA&rpar; - FIRST EVER](https://dev.to/marcorojas17/genesis-toluca-global-e8d9eac8-certified-2026-11-01-author-arkhe-zero-51h-meta-ai-5f8p)
-- [How I deploy my blog: Chinese on Alibaba Cloud, other languages on Cloudflare](https://dev.to/weiyi/how-i-deploy-my-blog-chinese-on-alibaba-cloud-other-languages-on-cloudflare-kg2)
-- [11 things your Stripe webhook handler has to survive &lpar;25-second clip&rpar;](https://dev.to/syncoders/11-things-your-stripe-webhook-handler-has-to-survive-25-second-clip-3460)
+- [LinkedIn&#39;s composer has no file input. So where does the upload go?](https://dev.to/omerbinsaleem/linkedins-composer-has-no-file-input-so-where-does-the-upload-go-25c3)
+- [Artificial Super Intelligence — Ch.06: Chapter 06. Strategic Dynamics [EN]](https://dev.to/richard_minsoogo/artificial-super-intelligence-ch06-chapter-06-strategic-dynamics-en-292d)
+- [Artificial Super Intelligence — Ch.05: Chapter 05. Capabilities of ASI [EN]](https://dev.to/richard_minsoogo/artificial-super-intelligence-ch05-chapter-05-capabilities-of-asi-en-2jli)
+- [Advanced Network Architecture for Webhook Ingestion: HTTP/3, Rust TLS, and eBPF/XDP](https://dev.to/instawebhook/advanced-network-architecture-for-webhook-ingestion-http3-rust-tls-and-ebpfxdp-4hee)
 <!-- BLOG-POST-LIST:END -->
 
 ## &#x1f4c8; GitHub Stats
