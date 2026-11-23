@@ -23,10 +23,10 @@ You can get latest blogs in the technology domain as given below.
 
 
 <!-- BLOG-POST-LIST:START -->
-- [I Broke One Laravel Migration on MySQL, PostgreSQL and SQLite. What MigrationFailed in 13.42 Changes](https://dev.to/hafiz619/i-broke-one-laravel-migration-on-mysql-postgresql-and-sqlite-what-migrationfailed-in-1342-changes-3p61)
-- [I built a multilingual K-pop lyrics and charts site with Next.js 16 and Cloudflare D1](https://dev.to/loveao_21ddef8346ba6926c5/i-built-a-multilingual-k-pop-lyrics-and-charts-site-with-nextjs-16-and-cloudflare-d1-5eoc)
-- [OpenTelemetry Java Agent 3.0 Migration: Kafka Dashboards](https://dev.to/krishna_y/opentelemetry-java-agent-30-migration-kafka-dashboards-28pa)
-- [Your Dunning Email Has to Survive the Inbox, Not the Editor](https://dev.to/swipe-again/your-dunning-email-has-to-survive-the-inbox-not-the-editor-2j6g)
+- [Weekday and weekend limits in my free Android app blocker, and a usage bug that only showed up after updates](https://dev.to/disconfirmai/weekday-and-weekend-limits-in-my-free-android-app-blocker-and-a-usage-bug-that-only-showed-up-1lod)
+- [The Ten Minutes Before You Hit Publish: Lessons from Building RankPilot AI](https://dev.to/saqib2619/the-ten-minutes-before-you-hit-publish-lessons-from-building-rankpilot-ai-3llk)
+- [CallCue, for the smile that words don’t carry](https://dev.to/atomdbc/callcue-for-the-smile-that-words-dont-carry-29ie)
+- [Introducing MathFun: Focused Math Practice, from Browser to Paper](https://dev.to/deployed_cafe/introducing-mathfun-focused-math-practice-from-browser-to-paper-a3f)
 <!-- BLOG-POST-LIST:END -->
 
 ## &#x1f4c8; GitHub Stats
