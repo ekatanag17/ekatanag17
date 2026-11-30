@@ -23,10 +23,10 @@ You can get latest blogs in the technology domain as given below.
 
 
 <!-- BLOG-POST-LIST:START -->
-- [Weekday and weekend limits in my free Android app blocker, and a usage bug that only showed up after updates](https://dev.to/disconfirmai/weekday-and-weekend-limits-in-my-free-android-app-blocker-and-a-usage-bug-that-only-showed-up-1lod)
-- [The Ten Minutes Before You Hit Publish: Lessons from Building RankPilot AI](https://dev.to/saqib2619/the-ten-minutes-before-you-hit-publish-lessons-from-building-rankpilot-ai-3llk)
-- [CallCue, for the smile that words don’t carry](https://dev.to/atomdbc/callcue-for-the-smile-that-words-dont-carry-29ie)
-- [Introducing MathFun: Focused Math Practice, from Browser to Paper](https://dev.to/deployed_cafe/introducing-mathfun-focused-math-practice-from-browser-to-paper-a3f)
+- [Out-of-Distribution Detection Scores: MSP, Energy, Mahalanobis, kNN, and ViM](https://dev.to/oasolomon/out-of-distribution-detection-scores-msp-energy-mahalanobis-knn-and-vim-2j32)
+- [How to Structure a Personal Knowledge Base from Notes and Bookmarks: PARA vs Zettelkasten vs 20 Flat Folders](https://dev.to/obolonsky/how-to-structure-a-personal-knowledge-base-from-notes-and-bookmarks-para-vs-zettelkasten-vs-20-4pp5)
+- [TrustMRR Alternative for India: Razorpay Founders Guide](https://dev.to/piplustheta/trustmrr-alternative-for-india-razorpay-founders-guide-4gmi)
+- [How to debug an AI agent in production: a 6-step incident workflow](https://dev.to/uncoil/how-to-debug-an-ai-agent-in-production-a-6-step-incident-workflow-2nic)
 <!-- BLOG-POST-LIST:END -->
 
 ## &#x1f4c8; GitHub Stats
