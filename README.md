@@ -23,10 +23,10 @@ You can get latest blogs in the technology domain as given below.
 
 
 <!-- BLOG-POST-LIST:START -->
-- [Out-of-Distribution Detection Scores: MSP, Energy, Mahalanobis, kNN, and ViM](https://dev.to/oasolomon/out-of-distribution-detection-scores-msp-energy-mahalanobis-knn-and-vim-2j32)
-- [How to Structure a Personal Knowledge Base from Notes and Bookmarks: PARA vs Zettelkasten vs 20 Flat Folders](https://dev.to/obolonsky/how-to-structure-a-personal-knowledge-base-from-notes-and-bookmarks-para-vs-zettelkasten-vs-20-4pp5)
-- [TrustMRR Alternative for India: Razorpay Founders Guide](https://dev.to/piplustheta/trustmrr-alternative-for-india-razorpay-founders-guide-4gmi)
-- [How to debug an AI agent in production: a 6-step incident workflow](https://dev.to/uncoil/how-to-debug-an-ai-agent-in-production-a-6-step-incident-workflow-2nic)
+- [Apps already on the market before 11 December 2027: what the CRA still asks of you](https://dev.to/shipmark/apps-already-on-the-market-before-11-december-2027-what-the-cra-still-asks-of-you-4pme)
+- [MD5 vs BLAKE2b vs SHA-256 on 10,000 files: the same benchmark gave me the opposite answer](https://dev.to/shipstackai/md5-vs-blake2b-vs-sha-256-on-10000-files-the-same-benchmark-gave-me-the-opposite-answer-4h4n)
+- [Language-Version Collision: Recording When a Reply Tool Pins the Wrong Locale of a Claim](https://dev.to/roy_mx_a48845cddf35f1c44f/language-version-collision-recording-when-a-reply-tool-pins-the-wrong-locale-of-a-claim-1ln3)
+- [Why AI agents inside workflows run on their own, and standalone agents don&#39;t](https://dev.to/kmantheone/why-ai-agents-inside-workflows-run-on-their-own-and-standalone-agents-dont-3322)
 <!-- BLOG-POST-LIST:END -->
 
 ## &#x1f4c8; GitHub Stats
