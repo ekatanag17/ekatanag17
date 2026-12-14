@@ -23,10 +23,10 @@ You can get latest blogs in the technology domain as given below.
 
 
 <!-- BLOG-POST-LIST:START -->
-- [Apps already on the market before 11 December 2027: what the CRA still asks of you](https://dev.to/shipmark/apps-already-on-the-market-before-11-december-2027-what-the-cra-still-asks-of-you-4pme)
-- [MD5 vs BLAKE2b vs SHA-256 on 10,000 files: the same benchmark gave me the opposite answer](https://dev.to/shipstackai/md5-vs-blake2b-vs-sha-256-on-10000-files-the-same-benchmark-gave-me-the-opposite-answer-4h4n)
-- [Language-Version Collision: Recording When a Reply Tool Pins the Wrong Locale of a Claim](https://dev.to/roy_mx_a48845cddf35f1c44f/language-version-collision-recording-when-a-reply-tool-pins-the-wrong-locale-of-a-claim-1ln3)
-- [Why AI agents inside workflows run on their own, and standalone agents don&#39;t](https://dev.to/kmantheone/why-ai-agents-inside-workflows-run-on-their-own-and-standalone-agents-dont-3322)
+- [The DEV Gift Exchange](https://dev.to/javz/the-dev-gift-exchange-2ob8)
+- [predicting Loan Approval Using Machine Learning with Python](https://dev.to/folasunkanmi/predicting-loan-approval-using-machine-learning-with-python-2926)
+- [How We Solved Concurrent Double-Bookings in Salon Scheduling Software Using MySQL Row Locking](https://dev.to/amstonix/how-we-solved-concurrent-double-bookings-in-salon-scheduling-software-using-mysql-row-locking-14cc)
+- [GPT-6.3 Astra: qué cambia, hacia dónde apunta y cómo elegir el nivel de esfuerzo](https://dev.to/julian_cardozo_dev/gpt-63-astra-que-cambia-hacia-donde-apunta-y-como-elegir-el-nivel-de-esfuerzo-a51)
 <!-- BLOG-POST-LIST:END -->
 
 ## &#x1f4c8; GitHub Stats
